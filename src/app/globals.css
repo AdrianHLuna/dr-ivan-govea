@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+/*
+ * Paleta real derivada por análisis de píxeles del logotipo real del Dr.
+ * Govea (LOGO/logo-full.png): acero #4B708E y navy profundo #1F3952 son
+ * los 2 únicos colores reales del logo (endoscopio + silueta de tubo
+ * digestivo en línea continua) — toda la paleta se deriva de ahí, sin
+ * inventar un tercer matiz. Fondo "papel hueso" neutro (ni azulado como
+ * el blueprint de Pedro Pablo, ni cálido-crema) para que el acero sea
+ * el único acento vivo real sobre una base casi neutra.
+ */
+:root {
+  --header-h: 104px; /* fallback antes de que HeaderHeightVar mida el real */
+  --ink: #1f3952; /* navy real del logo — texto, encabezados, líneas estructurales */
+  --ink-foreground: #faf9f6;
+  --primary: #4b708e; /* acero real del logo — acento principal: CTAs, enlaces, motivo */
+  --primary-foreground: #faf9f6;
+  --secondary: #6b7568; /* gris-verde neutro apagado — chrome secundario, nunca acento vivo */
+  --secondary-foreground: #faf9f6;
+  --background: #faf9f6; /* papel hueso neutro — fondo dominante */
+  --surface: #ffffff;
+  --foreground: #1f3952;
+  --muted: #ece9e3;
+  --muted-foreground: #6b6459;
+  --border: #dad5cb;
+  --accent: #b23b2e; /* rojo-ladrillo NUEVO, fundamento real: único uso en urgencias/alarma, nunca en el logo ni como campo de color */
+  --accent-foreground: #faf9f6;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+}
+
+/* Bug real recurrente en este proyecto (hallazgo en `dra-thamara-garcia`):
+   `--font-sans` en `@theme` NO basta en Tailwind v4 para que el body use
+   esa fuente. */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+/* Tarjeta "línea continua": radio grande uniforme + borde de tinta, SIN
+   sombra — ni el radio mínimo/borde duro del blueprint de Pedro Pablo ni
+   el blob asimétrico de Blanca; una forma redondeada consistente que se
+   siente "dibujada de un trazo", coherente con el motivo de línea continua. */
+.card-flow {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+}
+
+/* Motivo de marca "Línea Continua": redibuja el cable del endoscopio +
+   silueta del tubo digestivo del logo real como un trazo orgánico único
+   que se dibuja con stroke-dashoffset — nunca el mismo blob/sutura/
+   cascada/crescente de otros sitios del proyecto. */
+@keyframes flow-draw {
+  from { stroke-dashoffset: var(--flow-length, 900); opacity: 0; }
+  to { stroke-dashoffset: 0; opacity: 1; }
+}
+
+@keyframes flow-glow {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-panel-in {
+  animation: panel-in 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
