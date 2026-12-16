@@ -43,7 +43,7 @@ export default function FlowMotifField({ fragments }: FlowMotifFieldProps) {
           <div
             key={i}
             aria-hidden="true"
-            className="pointer-events-none absolute"
+            className="pointer-events-none absolute hidden md:block"
             style={{ top: f.top, bottom: f.bottom, left: f.left, right: f.right, width: f.width, height: f.height, opacity: f.opacity }}
           >
             {type === "line" && <FlowMotif className="h-full w-full" segment={f.segment} flip={f.flip} rotate={f.rotate} tone={f.tone} variant={f.variant} />}

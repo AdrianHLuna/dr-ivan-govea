@@ -47,7 +47,7 @@ export const symptoms: Symptom[] = [
       "d-colangitis",
     ],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/dolor-abdominal.jpg",
+    image: "/images/symptoms/dolor-abdominal.jpeg",
     seo: {
       title: "Dolor Abdominal: Causas y Cuándo Consultar",
       description: "Dolor abdominal: causas frecuentes, señales de alarma y cuándo consultar a un cirujano general en Celaya y Ciudad de México.",
@@ -89,7 +89,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-enfermedad-inflamatoria-intestinal", "d-colitis", "d-enfermedad-diverticular", "d-sindrome-intestino-irritable"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/diarrea-cronica.jpg",
+    image: "/images/symptoms/diarrea-cronica.jpeg",
     seo: {
       title: "Diarrea Crónica: Causas y Cuándo Consultar",
       description: "Diarrea crónica: causas frecuentes y cuándo consultar a un especialista digestivo en Celaya y Ciudad de México.",
@@ -130,7 +130,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-hernia-hiatal", "d-esofagitis-gastritis"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/reflujo-gastroesofagico.jpg",
+    image: "/images/symptoms/reflujo-gastroesofagico.jpeg",
     seo: {
       title: "Reflujo Gastroesofágico: Causas y Cuándo Consultar",
       description: "Reflujo gastroesofágico (agruras): causas y cuándo consultar a un especialista en Celaya y Ciudad de México.",
@@ -171,7 +171,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-estenosis-esofagica-colonica", "d-hernia-hiatal", "d-acalasia"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/disfagia.jpg",
+    image: "/images/symptoms/disfagia.jpeg",
     seo: {
       title: "Disfagia: Causas y Cuándo Consultar",
       description: "Disfagia (dificultad para tragar): causas y cuándo consultar a un especialista en Celaya y Ciudad de México.",
@@ -211,7 +211,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-estenosis-esofagica-colonica", "d-acalasia"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/odinofagia.jpg",
+    image: "/images/symptoms/odinofagia.jpeg",
     seo: {
       title: "Odinofagia: Causas y Cuándo Consultar",
       description: "Odinofagia (dolor al tragar): causas y cuándo consultar a un especialista en Celaya y Ciudad de México.",
@@ -253,7 +253,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-estenosis-esofagica-colonica", "d-sindrome-intestino-irritable", "d-enfermedad-diverticular"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/estrenimiento.jpg",
+    image: "/images/symptoms/estrenimiento.jpeg",
     seo: {
       title: "Estreñimiento: Causas y Cuándo Consultar",
       description: "Estreñimiento: causas frecuentes y cuándo consultar a un especialista digestivo en Celaya y Ciudad de México.",
@@ -294,7 +294,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-hernias-pared-abdominal", "d-sindrome-intestino-irritable", "d-pancreatitis"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/distension-abdominal.jpg",
+    image: "/images/symptoms/distension-abdominal.jpeg",
     seo: {
       title: "Distensión Abdominal: Causas y Cuándo Consultar",
       description: "Distensión abdominal: causas frecuentes y cuándo consultar a un cirujano general en Celaya y Ciudad de México.",
@@ -334,7 +334,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-sindrome-intestino-irritable"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/exceso-gases.jpg",
+    image: "/images/symptoms/exceso-gases.jpeg",
     seo: {
       title: "Exceso de Gases: Causas y Cuándo Consultar",
       description: "Exceso de gases (flatulencia): causas frecuentes y cuándo consultar a un especialista digestivo en Celaya y CDMX.",
@@ -376,7 +376,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-litiasis-vesicular", "d-apendicitis-aguda", "d-pancreatitis", "d-colangitis"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/nausea-vomito-cronico.jpg",
+    image: "/images/symptoms/nausea-vomito-cronico.jpeg",
     seo: {
       title: "Náusea y Vómito Crónico: Causas y Cuándo Consultar",
       description: "Náusea y vómito crónico: causas frecuentes y cuándo consultar a un cirujano general en Celaya y Ciudad de México.",
@@ -417,7 +417,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-helicobacter-pylori", "d-esofagitis-gastritis", "d-ulceras-gastricas-duodenales"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/dispepsia.jpg",
+    image: "/images/symptoms/dispepsia.jpeg",
     seo: {
       title: "Dispepsia: Causas y Cuándo Consultar",
       description: "Dispepsia (mala digestión): causas frecuentes y cuándo consultar a un especialista digestivo en Celaya y Ciudad de México.",
@@ -458,7 +458,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-sangrado-gastrointestinal", "d-varices-esofagicas-gastricas", "d-polipos-gastricos-colonicos", "d-ulceras-gastricas-duodenales"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/melena.jpg",
+    image: "/images/symptoms/melena.jpeg",
     seo: {
       title: "Melena (Heces Negras): Causas y Cuándo Consultar",
       description: "Melena (heces negras): señal de sangrado digestivo, causas y cuándo consultar con el Dr. Iván Govea en Celaya y CDMX.",
@@ -499,7 +499,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-varices-esofagicas-gastricas", "d-enfermedad-inflamatoria-intestinal", "d-acalasia"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/perdida-peso.jpg",
+    image: "/images/symptoms/perdida-peso.jpeg",
     seo: {
       title: "Pérdida de Peso Involuntaria: Causas y Cuándo Consultar",
       description: "Pérdida de peso no intencionada: causas digestivas y cuándo consultar en Celaya y Ciudad de México.",
@@ -540,7 +540,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-coledocolitiasis", "d-colangitis"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/ictericia.jpg",
+    image: "/images/symptoms/ictericia.jpeg",
     seo: {
       title: "Ictericia: Causas y Cuándo Consultar",
       description: "Ictericia (piel y ojos amarillos): causas biliares y cuándo consultar con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -581,7 +581,7 @@ export const symptoms: Symptom[] = [
     ],
     relatedConditions: ["d-enfermedad-hemorroidal"],
     lastReviewed: "2026-12-15",
-    image: "/images/symptoms/dolor-anal-rectal.jpg",
+    image: "/images/symptoms/dolor-anal-rectal.jpeg",
     seo: {
       title: "Dolor Anal y Rectal: Causas y Cuándo Consultar",
       description: "Dolor anal y rectal: causas frecuentes y cuándo consultar a un cirujano general en Celaya y Ciudad de México.",

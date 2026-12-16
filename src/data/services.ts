@@ -35,7 +35,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-helicobacter-pylori", "d-esofagitis-gastritis", "d-enfermedad-inflamatoria-intestinal", "d-colitis", "d-sindrome-intestino-irritable", "d-pancreatitis"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/valoracion-medica-integral.jpg",
+    image: "/images/services/valoracion-medica-integral.jpeg",
     seo: {
       title: "Valoración Médica Integral",
       description: "Valoración médica integral para síntomas digestivos, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -79,7 +79,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-sangrado-gastrointestinal", "d-varices-esofagicas-gastricas", "d-helicobacter-pylori", "d-polipos-gastricos-colonicos", "d-esofagitis-gastritis", "d-ulceras-gastricas-duodenales"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/endoscopia-digestiva-alta.jpg",
+    image: "/images/services/endoscopia-digestiva-alta.jpeg",
     seo: {
       title: "Endoscopia Digestiva Alta (Panendoscopia)",
       description: "Endoscopia digestiva alta para diagnóstico y tratamiento del tubo digestivo alto, con el Dr. Iván Govea en Celaya y CDMX.",
@@ -123,7 +123,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-sangrado-gastrointestinal", "d-polipos-gastricos-colonicos", "d-enfermedad-inflamatoria-intestinal", "d-colitis", "d-sindrome-intestino-irritable", "d-enfermedad-diverticular"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/colonoscopia.jpg",
+    image: "/images/services/colonoscopia.jpeg",
     seo: {
       title: "Colonoscopia",
       description: "Colonoscopia para detección de pólipos y enfermedades del colon, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -167,7 +167,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-coledocolitiasis", "d-pancreatitis", "d-colangitis"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/cpre.jpg",
+    image: "/images/services/cpre.jpeg",
     seo: {
       title: "CPRE: Colangiopancreatografía Retrógrada Endoscópica",
       description: "CPRE para coledocolitiasis, pancreatitis y colangitis, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -211,7 +211,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-litiasis-vesicular"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/colecistectomia-laparoscopica.jpg",
+    image: "/images/services/colecistectomia-laparoscopica.jpeg",
     seo: {
       title: "Colecistectomía Laparoscópica",
       description: "Cirugía laparoscópica de vesícula biliar para litiasis vesicular, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -255,7 +255,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-apendicitis-aguda"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/apendicectomia-laparoscopica.jpg",
+    image: "/images/services/apendicectomia-laparoscopica.jpeg",
     seo: {
       title: "Apendicectomía Laparoscópica",
       description: "Cirugía laparoscópica de urgencia para apendicitis aguda, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -299,7 +299,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-hernias-pared-abdominal"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/hernioplastia.jpg",
+    image: "/images/services/hernioplastia.jpeg",
     seo: {
       title: "Hernioplastía: Reparación de Hernias Abdominales",
       description: "Reparación quirúrgica de hernias de pared abdominal (hernioplastía), con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -343,7 +343,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-hernia-hiatal"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/funduplicatura.jpg",
+    image: "/images/services/funduplicatura.jpeg",
     seo: {
       title: "Funduplicatura: Cirugía Antirreflujo",
       description: "Funduplicatura para reflujo gastroesofágico persistente y hernia hiatal, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -387,7 +387,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-estenosis-esofagica-colonica", "d-acalasia"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/dilatacion-endoscopica.jpg",
+    image: "/images/services/dilatacion-endoscopica.jpeg",
     seo: {
       title: "Dilatación Endoscópica de Estenosis",
       description: "Dilatación endoscópica para estenosis esofágica, colónica y acalasia, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -431,7 +431,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-polipos-gastricos-colonicos"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/polipectomia-endoscopica.jpg",
+    image: "/images/services/polipectomia-endoscopica.jpeg",
     seo: {
       title: "Polipectomía Endoscópica",
       description: "Resección endoscópica de pólipos gástricos y colónicos, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -475,7 +475,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-varices-esofagicas-gastricas"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/tratamiento-endoscopico-varices.jpg",
+    image: "/images/services/tratamiento-endoscopico-varices.jpeg",
     seo: {
       title: "Tratamiento Endoscópico de Várices",
       description: "Ligadura y escleroterapia de várices esofágicas y gástricas, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -519,7 +519,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-sangrado-gastrointestinal", "d-ulceras-gastricas-duodenales"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/hemostasia-endoscopica.jpg",
+    image: "/images/services/hemostasia-endoscopica.jpeg",
     seo: {
       title: "Hemostasia Endoscópica: Control de Sangrado Digestivo",
       description: "Hemostasia endoscópica de urgencia para sangrado digestivo activo, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -563,7 +563,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-enfermedad-inflamatoria-intestinal", "d-enfermedad-diverticular"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/cirugia-laparoscopica-colon.jpg",
+    image: "/images/services/cirugia-laparoscopica-colon.jpeg",
     seo: {
       title: "Cirugía Laparoscópica Avanzada de Colon",
       description: "Cirugía laparoscópica de colon para diverticulitis complicada y enfermedad inflamatoria intestinal, con el Dr. Iván Govea.",
@@ -607,7 +607,7 @@ export const services: MedicalService[] = [
     ],
     relatedConditions: ["d-enfermedad-hemorroidal"],
     lastReviewed: "2026-12-15",
-    image: "/images/services/hemorroidectomia.jpg",
+    image: "/images/services/hemorroidectomia.jpeg",
     seo: {
       title: "Hemorroidectomía",
       description: "Cirugía de hemorroides (hemorroidectomía) para enfermedad hemorroidal avanzada, con el Dr. Iván Govea en Celaya y CDMX.",

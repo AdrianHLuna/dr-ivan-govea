@@ -57,7 +57,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-hemostasia-endoscopica", "sv-endoscopia-digestiva-alta", "sv-colonoscopia"],
     relatedSymptoms: ["sy-melena", "sy-dolor-abdominal"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/sangrado-gastrointestinal.jpg",
+    image: "/images/diseases/sangrado-gastrointestinal.jpeg",
     seo: {
       title: "Sangrado Gastrointestinal: Causas y Tratamiento",
       description: "Sangrado gastrointestinal alto y bajo: causas, señales de alarma y tratamiento endoscópico con el Dr. Iván Govea en Celaya y CDMX.",
@@ -118,7 +118,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-tratamiento-endoscopico-varices", "sv-endoscopia-digestiva-alta"],
     relatedSymptoms: ["sy-melena", "sy-perdida-peso"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/varices-esofagicas-gastricas.jpg",
+    image: "/images/diseases/varices-esofagicas-gastricas.jpeg",
     seo: {
       title: "Várices Esofágicas y Gástricas: Riesgos y Tratamiento",
       description: "Várices esofágicas y gástricas: causas, riesgo de sangrado y tratamiento endoscópico con el Dr. Iván Govea en Celaya y CDMX.",
@@ -180,7 +180,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-dilatacion-endoscopica"],
     relatedSymptoms: ["sy-disfagia", "sy-odinofagia", "sy-estrenimiento"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/estenosis-esofagica-colonica.jpg",
+    image: "/images/diseases/estenosis-esofagica-colonica.jpeg",
     seo: {
       title: "Estenosis Esofágica y Colónica: Tratamiento",
       description: "Estenosis esofágica y colónica: causas y tratamiento con dilatación endoscópica, con el Dr. Iván Govea en Celaya y CDMX.",
@@ -241,7 +241,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-endoscopia-digestiva-alta", "sv-valoracion-medica-integral"],
     relatedSymptoms: ["sy-dispepsia"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/helicobacter-pylori.jpg",
+    image: "/images/diseases/helicobacter-pylori.jpeg",
     seo: {
       title: "Infección por H. Pylori: Diagnóstico y Tratamiento",
       description: "Infección por H. pylori: diagnóstico endoscópico y tratamiento de erradicación con el Dr. Iván Govea en Celaya y CDMX.",
@@ -300,7 +300,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-cpre"],
     relatedSymptoms: ["sy-ictericia", "sy-dolor-abdominal"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/coledocolitiasis.jpg",
+    image: "/images/diseases/coledocolitiasis.jpeg",
     seo: {
       title: "Coledocolitiasis: Tratamiento con CPRE",
       description: "Coledocolitiasis (piedras en el conducto biliar): síntomas y tratamiento con CPRE, con el Dr. Iván Govea en Celaya y CDMX.",
@@ -359,7 +359,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-polipectomia-endoscopica", "sv-colonoscopia", "sv-endoscopia-digestiva-alta"],
     relatedSymptoms: ["sy-melena"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/polipos-gastricos-colonicos.jpg",
+    image: "/images/diseases/polipos-gastricos-colonicos.jpeg",
     seo: {
       title: "Pólipos Gástricos y Colónicos: Detección y Tratamiento",
       description: "Pólipos gástricos y colónicos: detección y resección endoscópica con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -419,7 +419,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-funduplicatura"],
     relatedSymptoms: ["sy-reflujo-gastroesofagico", "sy-disfagia"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/hernia-hiatal.jpg",
+    image: "/images/diseases/hernia-hiatal.jpeg",
     seo: {
       title: "Hernia Hiatal: Síntomas y Tratamiento Quirúrgico",
       description: "Hernia hiatal: causas, síntomas y tratamiento con funduplicatura, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -480,7 +480,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-endoscopia-digestiva-alta", "sv-valoracion-medica-integral"],
     relatedSymptoms: ["sy-reflujo-gastroesofagico", "sy-dispepsia"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/esofagitis-gastritis.jpg",
+    image: "/images/diseases/esofagitis-gastritis.jpeg",
     seo: {
       title: "Esofagitis y Gastritis: Causas y Tratamiento",
       description: "Esofagitis y gastritis: causas, diagnóstico endoscópico y tratamiento con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -541,7 +541,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-endoscopia-digestiva-alta", "sv-hemostasia-endoscopica"],
     relatedSymptoms: ["sy-melena", "sy-dispepsia"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/ulceras-gastricas-duodenales.jpg",
+    image: "/images/diseases/ulceras-gastricas-duodenales.jpeg",
     seo: {
       title: "Úlceras Gástricas y Duodenales: Síntomas y Tratamiento",
       description: "Úlceras gástricas y duodenales: causas, riesgo de sangrado y tratamiento, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -600,7 +600,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-colecistectomia-laparoscopica"],
     relatedSymptoms: ["sy-dolor-abdominal", "sy-nausea-vomito-cronico"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/litiasis-vesicular.jpg",
+    image: "/images/diseases/litiasis-vesicular.jpeg",
     seo: {
       title: "Piedras en la Vesícula: Tratamiento Quirúrgico",
       description: "Litiasis vesicular (piedras en la vesícula): síntomas y colecistectomía laparoscópica con el Dr. Iván Govea en Celaya y CDMX.",
@@ -660,7 +660,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-hernioplastia"],
     relatedSymptoms: ["sy-dolor-abdominal", "sy-distension-abdominal"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/hernias-pared-abdominal.jpg",
+    image: "/images/diseases/hernias-pared-abdominal.jpeg",
     seo: {
       title: "Hernias de Pared Abdominal: Tratamiento Quirúrgico",
       description: "Hernias de pared abdominal: síntomas y reparación quirúrgica (hernioplastía) con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -717,7 +717,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-apendicectomia-laparoscopica"],
     relatedSymptoms: ["sy-dolor-abdominal", "sy-nausea-vomito-cronico"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/apendicitis-aguda.jpg",
+    image: "/images/diseases/apendicitis-aguda.jpeg",
     seo: {
       title: "Apendicitis Aguda: Síntomas y Cirugía de Urgencia",
       description: "Apendicitis aguda: síntomas y apendicectomía laparoscópica de urgencia con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -778,7 +778,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-colonoscopia", "sv-cirugia-laparoscopica-colon", "sv-valoracion-medica-integral"],
     relatedSymptoms: ["sy-diarrea-cronica", "sy-perdida-peso"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/enfermedad-inflamatoria-intestinal.jpg",
+    image: "/images/diseases/enfermedad-inflamatoria-intestinal.jpeg",
     seo: {
       title: "Enfermedad Inflamatoria Intestinal (EII)",
       description: "Enfermedad inflamatoria intestinal (colitis ulcerosa y Crohn): diagnóstico y tratamiento con el Dr. Iván Govea en Celaya y CDMX.",
@@ -839,7 +839,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-colonoscopia", "sv-valoracion-medica-integral"],
     relatedSymptoms: ["sy-diarrea-cronica"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/colitis.jpg",
+    image: "/images/diseases/colitis.jpeg",
     seo: {
       title: "Colitis: Causas y Diagnóstico",
       description: "Colitis: causas, diagnóstico con colonoscopia y tratamiento con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -899,7 +899,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-valoracion-medica-integral", "sv-colonoscopia"],
     relatedSymptoms: ["sy-dolor-abdominal", "sy-distension-abdominal", "sy-exceso-gases", "sy-estrenimiento", "sy-diarrea-cronica"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/sindrome-intestino-irritable.jpg",
+    image: "/images/diseases/sindrome-intestino-irritable.jpeg",
     seo: {
       title: "Síndrome de Intestino Irritable: Diagnóstico y Manejo",
       description: "Síndrome de intestino irritable (colon irritable): diagnóstico y manejo con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -957,7 +957,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-dilatacion-endoscopica"],
     relatedSymptoms: ["sy-disfagia", "sy-odinofagia", "sy-perdida-peso"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/acalasia.jpg",
+    image: "/images/diseases/acalasia.jpeg",
     seo: {
       title: "Acalasia: Síntomas y Tratamiento Endoscópico",
       description: "Acalasia esofágica: síntomas y tratamiento con dilatación endoscópica, con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -1018,7 +1018,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-colonoscopia", "sv-cirugia-laparoscopica-colon"],
     relatedSymptoms: ["sy-estrenimiento", "sy-diarrea-cronica"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/enfermedad-diverticular.jpg",
+    image: "/images/diseases/enfermedad-diverticular.jpeg",
     seo: {
       title: "Enfermedad Diverticular: Diverticulosis y Diverticulitis",
       description: "Enfermedad diverticular del colon: diagnóstico y tratamiento con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -1080,7 +1080,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-hemorroidectomia"],
     relatedSymptoms: ["sy-dolor-anal-rectal"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/enfermedad-hemorroidal.jpg",
+    image: "/images/diseases/enfermedad-hemorroidal.jpeg",
     seo: {
       title: "Enfermedad Hemorroidal: Síntomas y Tratamiento",
       description: "Enfermedad hemorroidal (hemorroides): síntomas y tratamiento, incluida hemorroidectomía, con el Dr. Iván Govea en Celaya y CDMX.",
@@ -1140,7 +1140,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-cpre", "sv-valoracion-medica-integral"],
     relatedSymptoms: ["sy-dolor-abdominal", "sy-nausea-vomito-cronico", "sy-distension-abdominal"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/pancreatitis.jpg",
+    image: "/images/diseases/pancreatitis.jpeg",
     seo: {
       title: "Pancreatitis: Causas y Tratamiento",
       description: "Pancreatitis aguda y crónica: causas, síntomas y tratamiento con el Dr. Iván Govea en Celaya y Ciudad de México.",
@@ -1199,7 +1199,7 @@ export const diseases: MedicalCondition[] = [
     relatedServices: ["sv-cpre"],
     relatedSymptoms: ["sy-ictericia", "sy-dolor-abdominal", "sy-nausea-vomito-cronico"],
     lastReviewed: "2026-12-15",
-    image: "/images/diseases/colangitis.jpg",
+    image: "/images/diseases/colangitis.jpeg",
     seo: {
       title: "Colangitis: Urgencia Biliar y Tratamiento con CPRE",
       description: "Colangitis aguda: síntomas, urgencia y tratamiento con CPRE, con el Dr. Iván Govea en Celaya y Ciudad de México.",

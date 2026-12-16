@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function EnfermedadesPage() {
   return (
     <main className="relative mx-auto max-w-6xl px-4">
-      <div className="relative min-h-[220px] overflow-hidden">
+      <div className="relative overflow-hidden md:min-h-[220px]">
         <FlowMotifField
           fragments={[
             { top: "-10%", right: "-5%", width: 175, height: 340, segment: "upper", rotate: 6, opacity: 0.16, variant: "cable" },

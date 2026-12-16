@@ -21,7 +21,7 @@ export default function SintomasPage() {
 
   return (
     <main className="relative mx-auto max-w-3xl px-4 pb-20">
-      <div className="relative min-h-[220px] overflow-hidden">
+      <div className="relative overflow-hidden md:min-h-[220px]">
         <FlowMotifField
           fragments={[
             { top: "-6%", right: "-6%", width: 140, height: 270, segment: "full", tone: "primary", rotate: 10, opacity: 0.16, variant: "arco" },

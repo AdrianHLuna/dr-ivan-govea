@@ -39,7 +39,7 @@ export default function ContactoPage() {
     <main className="relative overflow-hidden pb-20">
       <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Contacto" }]} isDark={false} />
 
-      <header className="relative mx-auto min-h-[200px] max-w-5xl px-4 pb-8">
+      <header className="relative mx-auto max-w-5xl px-4 pb-8 md:min-h-[200px]">
         <FlowMotifField
           fragments={[
             { top: "-38px", right: "-20px", width: 135, height: 260, segment: "lower", flip: true, tone: "primary", rotate: -10, opacity: 0.16, variant: "cable" },

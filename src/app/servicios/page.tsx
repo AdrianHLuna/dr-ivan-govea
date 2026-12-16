@@ -25,7 +25,7 @@ export default function ServiciosPage() {
 
   return (
     <main className="relative mx-auto max-w-5xl px-4 pb-20">
-      <div className="relative min-h-[220px] overflow-hidden">
+      <div className="relative overflow-hidden md:min-h-[220px]">
         <FlowMotifField
           fragments={[
             { top: "-8%", left: "-5%", width: 155, height: 300, segment: "lower", flip: true, rotate: -6, opacity: 0.16, variant: "espiral" },

@@ -194,8 +194,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Síntomas: nube de etiquetas (solo texto, sin imagen) — ritmo
-          deliberadamente distinto y más ligero que el de Enfermedades. */}
+      {/* Síntomas: tarjetas horizontales compactas con imagen — ritmo visual
+          más ligero y distinto del carrusel escalonado de Enfermedades y del
+          acordeón de Servicios. */}
       <section aria-labelledby="symptoms-heading" className="relative overflow-hidden border-y border-border bg-muted/30 py-16">
         <FlowMotifField
           fragments={[
@@ -206,23 +207,37 @@ export default function Home() {
             { bottom: "3%", left: "3%", width: 170, height: 58, opacity: 0.1, type: "wave" },
           ]}
         />
-        <div className="relative mx-auto max-w-4xl px-4 text-center">
-          <h2 id="symptoms-heading" className="font-heading text-2xl font-semibold text-ink sm:text-3xl">
-            Síntomas que atendemos
-          </h2>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
+        <div className="relative mx-auto max-w-6xl px-4">
+          <div className="flex items-end justify-between gap-4">
+            <h2 id="symptoms-heading" className="font-heading text-2xl font-semibold text-ink sm:text-3xl">
+              Síntomas que atendemos
+            </h2>
+            <Link href="/sintomas" className="shrink-0 text-sm font-medium text-primary hover:underline">
+              Ver todos
+            </Link>
+          </div>
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
             {homeSymptoms.map((symptom) => (
               <Link
                 key={symptom.id}
                 href={`/sintomas/${symptom.slug}`}
-                className="rounded-full border border-border bg-surface px-5 py-3 text-sm font-medium text-ink transition-colors hover:border-primary hover:text-primary"
+                className="card-flow group flex w-full items-center gap-4 p-3 pr-5 transition-colors hover:border-primary sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.7rem)]"
               >
-                {symptom.name}
+                <div className="w-28 shrink-0 overflow-hidden rounded-[18px] sm:w-32">
+                  <CardImageHeader src={symptom.image} alt={symptom.name} aspect="4/3" />
+                </div>
+                <div className="min-w-0">
+                  <h3 className="font-heading text-base font-semibold text-ink transition-colors group-hover:text-primary">
+                    {symptom.name}
+                  </h3>
+                  {symptom.colloquialNames && symptom.colloquialNames.length > 0 && (
+                    <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">
+                      {symptom.colloquialNames.slice(0, 2).join(" · ")}
+                    </p>
+                  )}
+                </div>
               </Link>
             ))}
-            <Link href="/sintomas" className="rounded-full bg-ink px-5 py-3 text-sm font-medium text-ink-foreground">
-              Ver todos
-            </Link>
           </div>
         </div>
       </section>
