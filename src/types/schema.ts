@@ -166,6 +166,7 @@ export const MedicalServiceSchema = z.object({
   id: z.string(),
   slug: z.string().regex(SLUG),
   name: z.string(),
+  category: z.enum(["general", "endoscopia-bariatrica"]).optional(),
   description: z.string(),
   longDescription: z.string(),
   type: z.enum(["ambulatorio", "hospitalario", "consultorio"]),

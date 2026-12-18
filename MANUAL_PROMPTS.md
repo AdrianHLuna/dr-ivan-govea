@@ -155,7 +155,7 @@ Lighting: Soft studio lighting. Color Palette: Deep Navy (#1F3952) duct outline,
 
 ---
 
-## 💉 SECCIÓN 2: PROMPTS PARA SERVICIOS Y PROCEDIMIENTOS (14)
+## 💉 SECCIÓN 2: PROMPTS PARA SERVICIOS Y PROCEDIMIENTOS (15)
 
 ### 1. Valoración Médica Integral (`public/images/services/valoracion-medica-integral.jpeg`)
 ```text
@@ -239,6 +239,12 @@ Lighting: Clean surgical lighting. Color Palette: Deep Navy (#1F3952), Steel Blu
 ```text
 Discreet clinical photo of a calm, softly lit minor-procedure recovery room with clean linens and a glass of water on a side table, reassuring professional tone, no patient or anatomy shown.
 Lighting: Warm clinical light. Color Palette: Steel Blue (#4B708E), Warm Bone White (#FAF9F6). Composition: Centered room shot. Suffixes: high-fidelity clinical photography, 8k, soft editorial grade --ar 16:9 --v 6.0. Negative Prompt: blood, gore, nudity, text.
+```
+
+### 15. Colocación de Balón Intragástrico — Endoscopia Bariátrica (`public/images/services/balon-intragastrico.jpeg`)
+```text
+3D anatomical cross-section illustration of the stomach containing a smooth, rounded translucent steel-blue intragastric balloon resting gently inside the upper cavity, clean educational medical textbook diagram style, non-graphic.
+Lighting: Soft clinical studio lighting. Color Palette: Steel Blue (#4B708E) balloon accent, Deep Navy (#1F3952) outline, Warm Bone White (#FAF9F6) background, Warm Neutral Grey (#6B6459) shading. Composition: Centered anatomical cross-section with generous negative space. Suffixes: realistic medical CGI, 8k, soft editorial grade --ar 16:9 --v 6.0. Negative Prompt: blood, gore, text, watermark, hologram, neon.
 ```
 
 ---

@@ -17,6 +17,7 @@ const homeDiseases = homeDiseaseIds.map((id) => diseaseById.get(id)!).filter(Boo
 const serviceById = new Map(services.map((s) => [s.id, s]));
 const homeServiceIds = ["sv-endoscopia-digestiva-alta", "sv-colonoscopia", "sv-cpre", "sv-colecistectomia-laparoscopica", "sv-hernioplastia", "sv-apendicectomia-laparoscopica"];
 const homeServices = homeServiceIds.map((id) => serviceById.get(id)!).filter(Boolean);
+const bariatricServices = services.filter((s) => s.category === "endoscopia-bariatrica");
 
 const symptomById = new Map(symptoms.map((s) => [s.id, s]));
 const homeSymptomIds = ["sy-dolor-abdominal", "sy-reflujo-gastroesofagico", "sy-distension-abdominal", "sy-melena", "sy-ictericia"];
@@ -191,6 +192,58 @@ export default function Home() {
           <div className="mt-8">
             <ServicesAccordion services={homeServices} />
           </div>
+
+          {bariatricServices.length > 0 && (
+            <div className="mt-10 rounded-[28px] border border-primary/25 bg-muted/35 p-6 sm:p-8">
+              <div className="flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <p className="font-heading text-sm italic text-primary">Apartado especializado</p>
+                  <h3 className="font-heading mt-0.5 text-xl font-semibold text-ink sm:text-2xl">
+                    Endoscopia bariátrica
+                  </h3>
+                </div>
+                <Link href="/servicios" className="text-sm font-medium text-primary hover:underline">
+                  Ver en servicios
+                </Link>
+              </div>
+              <div className="mt-5 space-y-4">
+                {bariatricServices.map((service) => {
+                  const specs = [
+                    { label: "Tipo", value: service.type },
+                    { label: "Duración", value: service.duration },
+                    { label: "Anestesia", value: service.anesthesiaType },
+                  ].filter((s) => s.value);
+
+                  return (
+                    <article key={service.id} className="card-flow overflow-hidden p-4 sm:p-5">
+                      <div className="grid gap-5 sm:grid-cols-[240px_1fr] sm:items-center">
+                        <div className="overflow-hidden rounded-[20px]">
+                          <CardImageHeader src={service.image} alt={service.name} aspect="16/10" />
+                        </div>
+                        <div className="min-w-0">
+                          <h4 className="font-heading text-lg font-semibold text-ink">{service.name}</h4>
+                          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{service.description}</p>
+                          {specs.length > 0 && (
+                            <dl className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-sm">
+                              {specs.map((spec) => (
+                                <div key={spec.label} className="flex gap-1.5">
+                                  <dt className="text-muted-foreground">{spec.label}:</dt>
+                                  <dd className="font-medium text-ink">{spec.value}</dd>
+                                </div>
+                              ))}
+                            </dl>
+                          )}
+                          <Link href={`/servicios/${service.slug}`} className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">
+                            Ver ficha completa
+                          </Link>
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

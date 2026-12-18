@@ -614,4 +614,62 @@ export const services: MedicalService[] = [
       keywords: ["hemorroidectomía", "cirugía de hemorroides", "enfermedad hemorroidal tratamiento"],
     },
   },
+  {
+    id: "sv-balon-intragastrico",
+    slug: "balon-intragastrico",
+    name: "Colocación de Balón Intragástrico",
+    category: "endoscopia-bariatrica",
+    description:
+      "Procedimiento de endoscopia bariátrica sin cirugía que coloca un balón temporal en el estómago para favorecer la saciedad temprana y apoyar la pérdida de peso bajo seguimiento médico.",
+    longDescription:
+      "La colocación de balón intragástrico es un procedimiento de endoscopia bariátrica mínimamente invasivo, sin incisiones ni cirugía, diseñado para apoyar la pérdida de peso en pacientes candidatos. Bajo sedación y guía endoscópica, se introduce por vía oral un balón suave de grado médico que se llena una vez posicionado dentro del estómago, ocupando parte de su volumen para generar sensación de saciedad más rápida con porciones menores. Se acompaña de un plan integral de alimentación, actividad física y seguimiento estrecho hasta su retiro endoscópico programado.",
+    type: "ambulatorio",
+    anesthesiaType: "Sedación",
+    duration: "20 a 30 minutos",
+    recoveryTime: "El mismo día, con adaptación gradual de la dieta durante los primeros días",
+    isPainful: false,
+    benefits: [
+      "Procedimiento endoscópico sin cirugía, sin incisiones ni cicatrices",
+      "Favorece la sensación de saciedad temprana y el control de porciones",
+      "Totalmente reversible y temporal, con retiro endoscópico programado",
+      "Procedimiento ambulatorio de corta duración bajo sedación",
+    ],
+    postOpRecommendations: [
+      "Seguir de forma estricta la progresión de dieta líquida, blanda y sólida indicada en consulta",
+      "Mantener hidratación constante en sorbos pequeños durante los primeros días",
+      "Acudir a las consultas de seguimiento médico y nutricional para sostener la pérdida de peso",
+      "Programar el retiro endoscópico del balón dentro del plazo establecido por el especialista",
+    ],
+    faqs: [
+      {
+        question: "¿Quién es candidato a la colocación de balón intragástrico?",
+        answer:
+          "Personas con sobrepeso u obesidad que buscan una alternativa endoscópica sin cirugía y no han logrado resultados sostenidos solo con dieta y ejercicio. Siempre se requiere una valoración médica integral previa para confirmar que el estómago es apto y descartar contraindicaciones.",
+      },
+      {
+        question: "¿Requiere hospitalización o cirugía?",
+        answer:
+          "No. Tanto la colocación como el retiro se realizan por vía endoscópica a través de la boca, bajo sedación y de forma ambulatoria, por lo que el paciente regresa a casa el mismo día.",
+      },
+      {
+        question: "¿Qué molestias son esperables en los primeros días?",
+        answer:
+          "Durante los primeros días de adaptación pueden presentarse náusea, sensación de plenitud o cólico leve mientras el estómago se acostumbra al balón; se indican pautas claras de alimentación e hidratación y seguimiento cercano para sobrellevar esta etapa.",
+      },
+    ],
+    lastReviewed: "2026-12-16",
+    image: "/images/services/balon-intragastrico.jpeg",
+    seo: {
+      title: "Balón Intragástrico — Endoscopia Bariátrica",
+      description:
+        "Colocación de balón intragástrico para la pérdida de peso por endoscopia bariátrica sin cirugía, con el Dr. Iván Govea en Celaya y CDMX.",
+      keywords: [
+        "balón intragástrico",
+        "endoscopia bariátrica",
+        "pérdida de peso sin cirugía",
+        "balón gástrico Celaya",
+        "balón intragástrico CDMX",
+      ],
+    },
+  },
 ];

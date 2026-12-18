@@ -83,6 +83,9 @@ export default async function ServicePage(props: PageProps<"/servicios/[slug]">)
               { top: "190px", left: "3%", width: 90, height: 90, opacity: 0.1, type: "dots" },
             ]}
           />
+          {service.category === "endoscopia-bariatrica" && (
+            <p className="relative font-heading text-base italic text-primary">Endoscopia bariátrica</p>
+          )}
           <h1 className="relative font-heading text-3xl font-semibold text-ink sm:text-4xl">{service.name}</h1>
 
           <section className="mt-6">

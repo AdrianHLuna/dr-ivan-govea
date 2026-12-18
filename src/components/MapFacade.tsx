@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 interface Location {
   name: string;
@@ -19,28 +19,8 @@ interface MapFacadeProps {
  */
 export default function MapFacade({ locations }: MapFacadeProps) {
   const [active, setActive] = useState(0);
-  const [frameKey, setFrameKey] = useState(0);
   const loc = locations[active];
   const mapsEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(loc.address)}&output=embed`;
-
-  // Si cambia el devicePixelRatio (p. ej. al activar emulación móvil en
-  // DevTools o cambiar de monitor), remonta el iframe cross-origin para
-  // evitar que Chromium lo escale a 1/DPR en la esquina superior izquierda.
-  useEffect(() => {
-    let removeListener: (() => void) | undefined;
-    const watchDpr = () => {
-      const media = window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`);
-      const onChange = () => {
-        removeListener?.();
-        setFrameKey((k) => k + 1);
-        watchDpr();
-      };
-      media.addEventListener("change", onChange);
-      removeListener = () => media.removeEventListener("change", onChange);
-    };
-    watchDpr();
-    return () => removeListener?.();
-  }, []);
 
   return (
     <div>
@@ -62,7 +42,7 @@ export default function MapFacade({ locations }: MapFacadeProps) {
       )}
       <div className="relative h-[360px] w-full overflow-hidden bg-muted sm:h-[420px] md:h-[60vh]">
         <iframe
-          key={`${loc.name}-${frameKey}`}
+          key={loc.name}
           src={mapsEmbedUrl}
           width="100%"
           height="100%"

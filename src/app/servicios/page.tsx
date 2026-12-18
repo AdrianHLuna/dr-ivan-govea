@@ -7,20 +7,24 @@ import FlowMotifField from "@/components/FlowMotifField";
 
 export const metadata: Metadata = {
   title: "Cirugías y Procedimientos",
-  description: "Catálogo de cirugías, endoscopias y procedimientos digestivos disponibles en consulta.",
+  description: "Catálogo de cirugías, endoscopias, endoscopia bariátrica y procedimientos digestivos disponibles en consulta.",
   alternates: { canonical: "/servicios" },
 };
 
 /**
  * Índice agrupado por `type` real del schema (ambulatorio/hospitalario) —
  * agrupación basada en un dato real, no arbitraria, distinta del grid
- * plano de otros sitios y de las listas de Pedro Pablo.
+ * plano de otros sitios y de las listas de Pedro Pablo. Los procedimientos
+ * de endoscopia bariátrica se destacan en su propio apartado independiente.
  */
 export default function ServiciosPage() {
+  const bariatricServices = services.filter((s) => s.category === "endoscopia-bariatrica");
+  const generalServices = services.filter((s) => s.category !== "endoscopia-bariatrica");
+
   const groups = [
-    { title: "Procedimientos ambulatorios", items: services.filter((s) => s.type === "ambulatorio") },
-    { title: "Procedimientos hospitalarios", items: services.filter((s) => s.type === "hospitalario") },
-    { title: "Consulta", items: services.filter((s) => s.type === "consultorio") },
+    { title: "Procedimientos ambulatorios", items: generalServices.filter((s) => s.type === "ambulatorio") },
+    { title: "Procedimientos hospitalarios", items: generalServices.filter((s) => s.type === "hospitalario") },
+    { title: "Consulta", items: generalServices.filter((s) => s.type === "consultorio") },
   ].filter((g) => g.items.length > 0);
 
   return (
@@ -40,6 +44,54 @@ export default function ServiciosPage() {
           <h1 className="font-heading text-3xl font-semibold text-ink">Cirugías y procedimientos</h1>
         </header>
       </div>
+
+      {bariatricServices.length > 0 && (
+        <section aria-labelledby="bariatric-heading" className="mb-12 rounded-[28px] border border-primary/25 bg-muted/35 p-6 sm:p-8">
+          <p className="font-heading text-sm italic text-primary">Apartado especializado</p>
+          <h2 id="bariatric-heading" className="font-heading mt-1 text-2xl font-semibold text-ink">
+            Endoscopia bariátrica
+          </h2>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+            Alternativas endoscópicas sin cirugía enfocadas en apoyar la pérdida de peso de forma segura y con acompañamiento médico.
+          </p>
+          <div className="mt-6 space-y-5">
+            {bariatricServices.map((service) => {
+              const specs = [
+                { label: "Tipo", value: service.type },
+                { label: "Duración", value: service.duration },
+                { label: "Anestesia", value: service.anesthesiaType },
+              ].filter((s) => s.value);
+
+              return (
+                <article key={service.id} className="card-flow overflow-hidden p-4 sm:p-5">
+                  <div className="grid gap-5 sm:grid-cols-[240px_1fr] sm:items-center">
+                    <div className="overflow-hidden rounded-[20px]">
+                      <CardImageHeader src={service.image} alt={service.name} aspect="16/10" />
+                    </div>
+                    <div className="min-w-0">
+                      <h3 className="font-heading text-xl font-semibold text-ink">{service.name}</h3>
+                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{service.description}</p>
+                      {specs.length > 0 && (
+                        <dl className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-sm">
+                          {specs.map((spec) => (
+                            <div key={spec.label} className="flex gap-1.5">
+                              <dt className="text-muted-foreground">{spec.label}:</dt>
+                              <dd className="font-medium text-ink">{spec.value}</dd>
+                            </div>
+                          ))}
+                        </dl>
+                      )}
+                      <Link href={`/servicios/${service.slug}`} className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">
+                        Ver ficha completa
+                      </Link>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {groups.map((group) => (
         <section key={group.title} className="mb-10">
